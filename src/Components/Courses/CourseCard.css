@@ -1,0 +1,41 @@
+.course-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-title {
+    margin: 0 0 10px 0;
+    color:#beb8ff;
+    font-size: 1.3rem;
+}
+
+.course-level {
+    color: #7f8c8d;
+    margin-bottom: 20px;
+}
+
+.course-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+.sale-badge {
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
